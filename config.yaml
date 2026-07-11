@@ -13,7 +13,7 @@ logging:
   log_directory: logs/
   max_size_mb: 10
 secrets:
-  gemini_api_key: AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAZ5u5fJwI/E+Zm8xeHDR8DgAAAAAUAAAATgBPAFYAQQAgAEQAYQB0AGEAAAAQZgAAAAEAACAAAABcM3vd96ry1CctOu7RUdXkxEjna7lh7xCtdJzKySMACAAAAAAOgAAAAAIAACAAAAAvFpLKEU/GKvsW+rw4V0YVCrhz2VxvOBie2F1XEZp5XEAAAABlbbJtWDitoCqzb5UXY/SsOSs89Ci2uVZlJqQRaQ0NUHlrPc0Ywx4SLR7y5gz6Y+zEFDyxH9Q3EFeWJpQQetBPQAAAAPPBzrmGaRNzL6m9TgGsEb8ayIO1x6OUZRfWWa+HuOjxzB59uqJPUNss3hRQQ2CJl7bqOG95Wv7XG4zdHdxoOwg=
+  gemini_api_key: YOUR_API_KEY
 voice:
   stt_enabled: true
   wake_word: hey_nova
