@@ -1,0 +1,17 @@
+app:
+  theme: "dark"
+  dev_mode: false
+database:
+  db_path: "data/nova.sqlite"
+ai:
+  provider: "gemini"
+  model: "gemini-1.5-flash"
+voice:
+  wake_word: "hey_nova"
+  stt_enabled: true
+logging:
+  level: "INFO"
+  log_directory: "logs/"
+  max_size_mb: 10
+  backup_count: 14
+  enable_console: true

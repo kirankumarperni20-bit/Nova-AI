@@ -1,0 +1,30 @@
+{
+  "plugin_id": "com.nova.browser",
+  "display_name": "Web Browser Automation Plugin",
+  "version": "1.0.0",
+  "entry_point": "browser_plugin.py",
+  "class_name": "BrowserPlugin",
+  "description": "Enables web browsing, page reading, and form automations via Playwright.",
+  "permissions": ["NETWORK_ACCESS"],
+  "actions": [
+    {
+      "name": "navigate_url",
+      "description": "Open the browser and load a web page URL.",
+      "arguments": {
+        "url": "Target web page address (e.g. 'https://www.google.com')."
+      }
+    },
+    {
+      "name": "extract_text",
+      "description": "Extract raw body text from the active browser tab.",
+      "arguments": {}
+    },
+    {
+      "name": "click_element",
+      "description": "Click an HTML element matching a CSS selector.",
+      "arguments": {
+        "selector": "CSS selector path (e.g. 'button#submit')."
+      }
+    }
+  ]
+}

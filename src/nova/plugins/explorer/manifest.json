@@ -1,0 +1,26 @@
+{
+  "plugin_id": "com.nova.explorer",
+  "display_name": "Windows File Explorer Plugin",
+  "version": "1.0.0",
+  "entry_point": "explorer_plugin.py",
+  "class_name": "ExplorerPlugin",
+  "description": "Allows search, listing, and validation of local files and directories.",
+  "permissions": ["FILESYSTEM_READ"],
+  "actions": [
+    {
+      "name": "search_files",
+      "description": "Search local files in a folder matching a wildcard glob pattern.",
+      "arguments": {
+        "directory": "Target root folder directory path.",
+        "pattern": "Glob wildcard filter (e.g. '*.txt')."
+      }
+    },
+    {
+      "name": "list_dir",
+      "description": "List all immediate child items inside a directory folder.",
+      "arguments": {
+        "directory": "Target directory folder path."
+      }
+    }
+  ]
+}

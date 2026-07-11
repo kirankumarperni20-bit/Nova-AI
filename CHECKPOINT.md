@@ -1,0 +1,92 @@
+# NOVA Project Checkpoint
+
+## Current Status
+- **Current Phase**: Phase 6: Code Audit, Security Audit & Verification
+- **Current Module**: Project Audit & Polish
+- **Next Module**: Project Wrap-up & Delivery
+- **Estimated Completion**: 2026-07-31
+
+---
+
+## Completed Files
+- `README.md` (Vision and stack overview)
+- `pyproject.toml` (Build system and dependencies)
+- `.gitignore` (Git exclusions)
+- `.agents/AGENTS.md` (Workspace standard rules)
+- `CHECKPOINT.md` (Dynamic task checkpoints)
+- `nova.spec` (PyInstaller packaging specifications)
+- `docs/ARCHITECTURE.md` (Layered designs)
+- `docs/PLUGINS.md` (Plugin specification & Contracts)
+- `docs/MEMORY.md` (Database & Vector Store API guides)
+- `docs/PLANNER.md` (Cognitive loops, Router FSMs, and Plan schemas)
+- `docs/ROADMAP.md` (Overview timeline)
+- `docs/ARCHITECTURE_DESIGN_DOCUMENT.md` (30-point Blueprint)
+- `docs/IMPLEMENTATION_ROADMAP.md` (10 milestones roadmap)
+- `docs/designs/configuration_system.md` (Config specifications)
+- `docs/designs/logging_system.md` (Logging specifications)
+- `docs/designs/database_system.md` (Episodic SQLite database design)
+- `docs/designs/semantic_memory.md` (Semantic vector memory design)
+- `docs/designs/planner_system.md` (LLM planner and intent router design)
+- `docs/designs/action_router.md` (Execution router and plan repair design)
+- `docs/designs/plugin_system.md` (Dynamic plugin subsystem design)
+- `docs/designs/gui_and_api.md` (Desktop GUI and FastAPI server design)
+- `docs/designs/automation_senses.md` (Browser automation and screen vision design)
+- `docs/designs/speech_and_packaging.md` (Speech thread loops and executable bundler design)
+- `src/main.py` (App bootstrap loop)
+- `src/nova/domain/interfaces.py` (Speech contract)
+- `src/nova/domain/entities.py` (Domain entities)
+- `src/nova/domain/memory_interfaces.py` (Database Repository contracts)
+- `src/nova/domain/vector_interface.py` (IVectorStore contract)
+- `src/nova/domain/planner_interface.py` (IPlanner contract)
+- `src/nova/domain/router_interface.py` (IActionRouter and safety gate contracts)
+- `src/nova/domain/plugin_interface.py` (IPlugin contract interface)
+- `src/nova/core/parser.py` (CLI router)
+- `src/nova/infrastructure/speech_stub.py` (TTS fallback engine)
+- `src/nova/infrastructure/database/connection.py` (SQLite connection manager)
+- `src/nova/infrastructure/database/repositories.py` (SQLite repositories)
+- `src/nova/infrastructure/database/embedder.py` (Sentence-Transformers offline wrapper)
+- `src/nova/infrastructure/database/vector_store.py` (Binary BLOB SQLite vector database)
+- `src/nova/core/config/defaults.yaml` (Base settings configuration)
+- `src/nova/core/config/models.py` (Pydantic validation schemas)
+- `src/nova/core/config/encryptor.py` (DPAPI key cryptor)
+- `src/nova/core/config/manager.py` (Configuration loader Singleton)
+- `src/nova/core/logging/filters.py` (LogScrubber filter)
+- `src/nova/core/logging/handlers.py` (Multi-process IPC queue)
+- `src/nova/core/logging/manager.py` (Loguru settings binder)
+- `src/nova/core/brain/llm_client.py` (Generative AI API client wrappers)
+- `src/nova/core/planner/agent_planner.py` (Generative plan compiler and Pydantic validator)
+- `src/nova/core/router/safety_gate.py` (Safety verification gate)
+- `src/nova/core/router/action_router.py` (Plan execution router loop)
+- `src/nova/plugins/base.py` (BasePlugin class implementation)
+- `src/nova/core/plugins/loader.py` (PluginManager dynamic scanner)
+- `src/nova/plugins/explorer/manifest.json` (Explorer plugin metadata)
+- `src/nova/plugins/explorer/explorer_plugin.py` (Explorer filesystem actions)
+- `src/nova/presentation/api/server.py` (FastAPI endpoints and sockets)
+- `src/nova/presentation/gui/dashboard.py` (CustomTkinter GUI application client)
+- `src/nova/plugins/browser/manifest.json` (Web browser automation plugin metadata)
+- `src/nova/plugins/browser/browser_plugin.py` (Playwright automation action executions)
+- `src/nova/infrastructure/vision/screen_capture.py` (MSS screenshot and OCR coordinates)
+- `src/nova/infrastructure/voice/wake_word.py` (OpenWakeWord microphone listener)
+- `tests/mocks/mock_embedder.py` (Deterministic vector mock embedder)
+- `tests/mocks/mock_llm.py` (Structured plan JSON mock LLM)
+- `tests/unit/test_parser.py` (CLI command tests)
+- `tests/unit/test_speech.py` (Speech stub tests)
+- `tests/unit/test_config.py` (Configuration validator tests)
+- `tests/unit/test_logging.py` (Scrubber and rotating tests)
+- `tests/unit/test_database.py` (SQLite repository transactional tests)
+- `tests/unit/test_vector_store.py` (Vector similarity and loading tests)
+- `tests/unit/test_planner.py` (Intent classification and planner tests)
+- `tests/unit/test_router.py` (Action Router and variables interpolation tests)
+- `tests/unit/test_plugins.py` (Dynamic loader and Explorer tests)
+- `tests/unit/test_api.py` (FastAPI and WebSocket connection tests)
+- `tests/unit/test_browser_plugin.py` (Playwright mock executions tests)
+- `tests/unit/test_vision.py` (MSS and coordinate math test blocks)
+- `tests/unit/test_wake_word.py` (WakeWord listener thread tests)
+- Standard packaging packages: `__init__.py` files
+
+---
+
+## Pending Tasks (Audit Phase)
+- Review and refine codebase formatting and styling.
+- Perform a final validation of the test suite.
+- Compile developer guide documentation.
