@@ -23,28 +23,46 @@ To create the most advanced, secure, and developer-friendly open-source Windows 
 NOVA is built on Clean Architecture principles, ensuring that components are highly modular, decoupled, and testable.
 
 ```
-                  ┌──────────────────────────────┐
-                  │      Presentation Layer      │
-                  │   (CustomTkinter GUI / API)  │
-                  └──────────────┬───────────────┘
-                                 │
-                                 ▼
-                  ┌──────────────────────────────┐
-                  │      Application Layer       │
-                  │  (Intent, Planner, Router)   │
-                  └──────────────┬───────────────┘
-                                 │
-                                 ▼
-                  ┌──────────────────────────────┐
-                  │         Domain Layer         │
-                  │  (Entities, Plugin Contracts)│
-                  └──────────────┬───────────────┘
-                                 │
-                                 ▼
-                  ┌──────────────────────────────┐
-                  │     Infrastructure Layer     │
-                  │  (OS, Database, Vision, AI)  │
-                  └──────────────────────────────┘
+                                            👤 USER
+                              │
+            ┌─────────────────┴─────────────────┐
+            │                                   │
+         🎤 Voice                           💬 Text
+            │                                   │
+            └───────────────┬───────────────────┘
+                            ▼
+                   Speech Recognition
+                    (Faster Whisper)
+                            │
+                            ▼
+                   Natural Language
+                            │
+                            ▼
+                  AI Intent Engine (LLM)
+                  Gemini / OpenAI / Ollama
+                            │
+                            ▼
+                  Structured Intent (JSON)
+                            │
+                            ▼
+                      Task Planner
+                  (Multi-step Reasoning)
+                            │
+                            ▼
+                     Action Router
+                            │
+      ┌───────────────┬───────────────┬───────────────┐
+      ▼               ▼               ▼               ▼
+ Browser        Windows API      VS Code       Future Plugins
+  Plugin          Plugin          Plugin
+      │               │               │
+      └───────────────┴───────────────┘
+                            │
+                            ▼
+                   Response Generator
+                            │
+                            ▼
+                     Voice / Text Output
 ```
 
 ---
